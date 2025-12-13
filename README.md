@@ -1,6 +1,7 @@
+
 # Convertisseur de Formats de Fichiers
 
-Une application Tkinter simple pour convertir des formats de fichiers utilisant Pandoc.
+Une application desktop pour convertir des formats de fichiers utilisant Pandoc.
 
 ## Formats Supportés
 
@@ -14,56 +15,62 @@ Une application Tkinter simple pour convertir des formats de fichiers utilisant 
 
 ## Prérequis
 
-- Python 3.x
 - pandoc (installé système)
-- pypandoc
-- customtkinter
 - wkhtmltopdf (pour PDF)
 
-## Installation
+## Installation de dépendances système
 
-1. Installez les dépendances Python :
-   ```
-   pip install -r requirements.txt
-   ```
+Sur Ubuntu/Debian :
+```
+sudo apt install pandoc wkhtmltopdf
+```
 
-2. Installez pandoc (sur Ubuntu/Debian) :
-   ```
-   sudo apt install pandoc texlive-latex-base wkhtmltopdf
-   ```
+Sur macOS :
+```
+brew install pandoc wkhtmltopdf
+```
+
+Sur Windows :
+- Téléchargez et installez pandoc : https://pandoc.org/installing.html
+- Téléchargez et installez wkhtmltopdf : https://wkhtmltopdf.org/downloads.html
+
 
 ## Utilisation
 
-Activez l'environnement virtuel :
-```
-source venv/bin/activate
-```
+1. Dans le dossier `dist/app/`, lancez l'application exécutable `app`
+2. Cliquez sur "Sélectionner le Fichier d'Entrée"
+3. Choisissez le format de sortie souhaité
+4. Cliquez sur "Convertir"
+5. Le fichier converti sera créé dans le même dossier que le fichier original
 
-Lancez l'application :
+## Structure de l'exécutable
+
+L'exécutable est organisé comme suit :
 ```
-python app.py
-```
-
-1. Cliquez sur "Sélectionner le Fichier d'Entrée" pour choisir un fichier.
-2. Choisissez le format de sortie dans le menu déroulant.
-3. Cliquez sur "Convertir".
-
-Le fichier converti sera enregistré dans le même dossier avec la nouvelle extension.
-
-## Usage
-
-Activate the virtual environment:
-```
-source venv/bin/activate
+dist/app/
+├── app              # Exécutable principal
+└── _internal/       # Dossier contenant toutes les dépendances
+    ├── base_library.zip
+    ├── *.so         # Bibliothèques dynamiques
+    └── ...          # Autres fichiers nécessaires
 ```
 
-Run the application:
-```
-python app.py
-```
+## Création de l'exécutable
 
-1. Click "Select Input File" to choose a file.
-2. Select the desired output format.
-3. Click "Convert" to perform the conversion.
+Pour générer un nouvel exécutable :
 
-The converted file will be saved in the same directory with the new extension.
+1. Installez PyInstaller :
+   ```
+   pip install pyinstaller
+   ```
+
+2. Générez l'exécutable :
+   ```
+   pyinstaller --onedir --windowed app.py
+   ```
+
+3. L'exécutable sera créé dans le dossier `dist/app/`
+
+## Partage
+
+L'ensemble du dossier `dist/app/` peut être partagé tel quel sans installation Python. Les utilisateurs n'ont besoin que d'installer les dépendances système (pandoc et wkhtmltopdf) sur leur système.

@@ -1,3 +1,4 @@
+
 pypandoc
 customtkinter
-requests
+pyinstaller

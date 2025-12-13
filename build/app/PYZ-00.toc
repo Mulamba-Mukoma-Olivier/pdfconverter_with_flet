@@ -307,18 +307,9 @@
   ('_aix_support', '/usr/lib/python3.12/_aix_support.py', 'PYMODULE'),
   ('_compat_pickle', '/usr/lib/python3.12/_compat_pickle.py', 'PYMODULE'),
   ('_compression', '/usr/lib/python3.12/_compression.py', 'PYMODULE'),
-  ('_distutils_hack',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/_distutils_hack/__init__.py',
-   'PYMODULE'),
-  ('_distutils_hack.override',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/_distutils_hack/override.py',
-   'PYMODULE'),
   ('_py_abc', '/usr/lib/python3.12/_py_abc.py', 'PYMODULE'),
   ('_pydatetime', '/usr/lib/python3.12/_pydatetime.py', 'PYMODULE'),
   ('_pydecimal', '/usr/lib/python3.12/_pydecimal.py', 'PYMODULE'),
-  ('_sitebuiltins', '/usr/lib/python3.12/_sitebuiltins.py', 'PYMODULE'),
   ('_strptime', '/usr/lib/python3.12/_strptime.py', 'PYMODULE'),
   ('_sysconfigdata__x86_64-linux-gnu',
    '/usr/lib/python3.12/_sysconfigdata__x86_64-linux-gnu.py',
@@ -389,9 +380,45 @@
    '/usr/lib/python3.12/asyncio/windows_utils.py',
    'PYMODULE'),
   ('base64', '/usr/lib/python3.12/base64.py', 'PYMODULE'),
+  ('bdb', '/usr/lib/python3.12/bdb.py', 'PYMODULE'),
   ('bisect', '/usr/lib/python3.12/bisect.py', 'PYMODULE'),
   ('bz2', '/usr/lib/python3.12/bz2.py', 'PYMODULE'),
   ('calendar', '/usr/lib/python3.12/calendar.py', 'PYMODULE'),
+  ('charset_normalizer',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/charset_normalizer/__init__.py',
+   'PYMODULE'),
+  ('charset_normalizer.api',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/charset_normalizer/api.py',
+   'PYMODULE'),
+  ('charset_normalizer.cd',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/charset_normalizer/cd.py',
+   'PYMODULE'),
+  ('charset_normalizer.constant',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/charset_normalizer/constant.py',
+   'PYMODULE'),
+  ('charset_normalizer.legacy',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/charset_normalizer/legacy.py',
+   'PYMODULE'),
+  ('charset_normalizer.models',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/charset_normalizer/models.py',
+   'PYMODULE'),
+  ('charset_normalizer.utils',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/charset_normalizer/utils.py',
+   'PYMODULE'),
+  ('charset_normalizer.version',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/charset_normalizer/version.py',
+   'PYMODULE'),
+  ('cmd', '/usr/lib/python3.12/cmd.py', 'PYMODULE'),
+  ('code', '/usr/lib/python3.12/code.py', 'PYMODULE'),
+  ('codeop', '/usr/lib/python3.12/codeop.py', 'PYMODULE'),
   ('colorsys', '/usr/lib/python3.12/colorsys.py', 'PYMODULE'),
   ('concurrent', '/usr/lib/python3.12/concurrent/__init__.py', 'PYMODULE'),
   ('concurrent.futures',
@@ -406,7 +433,6 @@
   ('concurrent.futures.thread',
    '/usr/lib/python3.12/concurrent/futures/thread.py',
    'PYMODULE'),
-  ('configparser', '/usr/lib/python3.12/configparser.py', 'PYMODULE'),
   ('contextlib', '/usr/lib/python3.12/contextlib.py', 'PYMODULE'),
   ('contextvars', '/usr/lib/python3.12/contextvars.py', 'PYMODULE'),
   ('copy', '/usr/lib/python3.12/copy.py', 'PYMODULE'),
@@ -613,6 +639,7 @@
   ('decimal', '/usr/lib/python3.12/decimal.py', 'PYMODULE'),
   ('difflib', '/usr/lib/python3.12/difflib.py', 'PYMODULE'),
   ('dis', '/usr/lib/python3.12/dis.py', 'PYMODULE'),
+  ('doctest', '/usr/lib/python3.12/doctest.py', 'PYMODULE'),
   ('email', '/usr/lib/python3.12/email/__init__.py', 'PYMODULE'),
   ('email._encoded_words',
    '/usr/lib/python3.12/email/_encoded_words.py',
@@ -641,6 +668,7 @@
   ('email.policy', '/usr/lib/python3.12/email/policy.py', 'PYMODULE'),
   ('email.quoprimime', '/usr/lib/python3.12/email/quoprimime.py', 'PYMODULE'),
   ('email.utils', '/usr/lib/python3.12/email/utils.py', 'PYMODULE'),
+  ('fileinput', '/usr/lib/python3.12/fileinput.py', 'PYMODULE'),
   ('fnmatch', '/usr/lib/python3.12/fnmatch.py', 'PYMODULE'),
   ('fractions', '/usr/lib/python3.12/fractions.py', 'PYMODULE'),
   ('ftplib', '/usr/lib/python3.12/ftplib.py', 'PYMODULE'),
@@ -794,68 +822,585 @@
   ('netrc', '/usr/lib/python3.12/netrc.py', 'PYMODULE'),
   ('nturl2path', '/usr/lib/python3.12/nturl2path.py', 'PYMODULE'),
   ('numbers', '/usr/lib/python3.12/numbers.py', 'PYMODULE'),
+  ('numpy',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/__init__.py',
+   'PYMODULE'),
+  ('numpy.__config__',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/__config__.py',
+   'PYMODULE'),
+  ('numpy._array_api_info',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_array_api_info.py',
+   'PYMODULE'),
+  ('numpy._core',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/__init__.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_add_newdocs.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs_scalars',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_add_newdocs_scalars.py',
+   'PYMODULE'),
+  ('numpy._core._asarray',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_asarray.py',
+   'PYMODULE'),
+  ('numpy._core._dtype',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_dtype.py',
+   'PYMODULE'),
+  ('numpy._core._dtype_ctypes',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_dtype_ctypes.py',
+   'PYMODULE'),
+  ('numpy._core._exceptions',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_exceptions.py',
+   'PYMODULE'),
+  ('numpy._core._internal',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_internal.py',
+   'PYMODULE'),
+  ('numpy._core._machar',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_machar.py',
+   'PYMODULE'),
+  ('numpy._core._methods',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_methods.py',
+   'PYMODULE'),
+  ('numpy._core._string_helpers',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_string_helpers.py',
+   'PYMODULE'),
+  ('numpy._core._type_aliases',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_type_aliases.py',
+   'PYMODULE'),
+  ('numpy._core._ufunc_config',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/_ufunc_config.py',
+   'PYMODULE'),
+  ('numpy._core.arrayprint',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/arrayprint.py',
+   'PYMODULE'),
+  ('numpy._core.defchararray',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/defchararray.py',
+   'PYMODULE'),
+  ('numpy._core.einsumfunc',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py',
+   'PYMODULE'),
+  ('numpy._core.fromnumeric',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py',
+   'PYMODULE'),
+  ('numpy._core.function_base',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/function_base.py',
+   'PYMODULE'),
+  ('numpy._core.getlimits',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/getlimits.py',
+   'PYMODULE'),
+  ('numpy._core.memmap',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/memmap.py',
+   'PYMODULE'),
+  ('numpy._core.multiarray',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/multiarray.py',
+   'PYMODULE'),
+  ('numpy._core.numeric',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/numeric.py',
+   'PYMODULE'),
+  ('numpy._core.numerictypes',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/numerictypes.py',
+   'PYMODULE'),
+  ('numpy._core.overrides',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/overrides.py',
+   'PYMODULE'),
+  ('numpy._core.printoptions',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/printoptions.py',
+   'PYMODULE'),
+  ('numpy._core.records',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/records.py',
+   'PYMODULE'),
+  ('numpy._core.shape_base',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/shape_base.py',
+   'PYMODULE'),
+  ('numpy._core.strings',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/strings.py',
+   'PYMODULE'),
+  ('numpy._core.umath',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_core/umath.py',
+   'PYMODULE'),
+  ('numpy._distributor_init',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_distributor_init.py',
+   'PYMODULE'),
+  ('numpy._expired_attrs_2_0',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_expired_attrs_2_0.py',
+   'PYMODULE'),
+  ('numpy._globals',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_globals.py',
+   'PYMODULE'),
+  ('numpy._pytesttester',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_pytesttester.py',
+   'PYMODULE'),
+  ('numpy._typing',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/__init__.py',
+   'PYMODULE'),
+  ('numpy._typing._add_docstring',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_add_docstring.py',
+   'PYMODULE'),
+  ('numpy._typing._array_like',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_array_like.py',
+   'PYMODULE'),
+  ('numpy._typing._char_codes',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_char_codes.py',
+   'PYMODULE'),
+  ('numpy._typing._dtype_like',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_dtype_like.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_nbit.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit_base',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_nbit_base.py',
+   'PYMODULE'),
+  ('numpy._typing._nested_sequence',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_nested_sequence.py',
+   'PYMODULE'),
+  ('numpy._typing._scalars',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_scalars.py',
+   'PYMODULE'),
+  ('numpy._typing._shape',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_shape.py',
+   'PYMODULE'),
+  ('numpy._typing._ufunc',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_typing/_ufunc.py',
+   'PYMODULE'),
+  ('numpy._utils',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_utils/__init__.py',
+   'PYMODULE'),
+  ('numpy._utils._convertions',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_utils/_convertions.py',
+   'PYMODULE'),
+  ('numpy._utils._inspect',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/_utils/_inspect.py',
+   'PYMODULE'),
+  ('numpy.char',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/char/__init__.py',
+   'PYMODULE'),
+  ('numpy.core',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/core/__init__.py',
+   'PYMODULE'),
+  ('numpy.core._utils',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/core/_utils.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/ctypeslib/__init__.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib._ctypeslib',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/ctypeslib/_ctypeslib.py',
+   'PYMODULE'),
+  ('numpy.dtypes',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/dtypes.py',
+   'PYMODULE'),
+  ('numpy.exceptions',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/exceptions.py',
+   'PYMODULE'),
+  ('numpy.f2py',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py.__version__',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/__version__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/_backends/__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._backend',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/_backends/_backend.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._distutils',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/_backends/_distutils.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._meson',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/_backends/_meson.py',
+   'PYMODULE'),
+  ('numpy.f2py._isocbind',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/_isocbind.py',
+   'PYMODULE'),
+  ('numpy.f2py.auxfuncs',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/auxfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.capi_maps',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/capi_maps.py',
+   'PYMODULE'),
+  ('numpy.f2py.cb_rules',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/cb_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.cfuncs',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/cfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.common_rules',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/common_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.crackfortran',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/crackfortran.py',
+   'PYMODULE'),
+  ('numpy.f2py.diagnose',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/diagnose.py',
+   'PYMODULE'),
+  ('numpy.f2py.f2py2e',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/f2py2e.py',
+   'PYMODULE'),
+  ('numpy.f2py.f90mod_rules',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/f90mod_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.func2subr',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/func2subr.py',
+   'PYMODULE'),
+  ('numpy.f2py.rules',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.symbolic',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/symbolic.py',
+   'PYMODULE'),
+  ('numpy.f2py.use_rules',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/f2py/use_rules.py',
+   'PYMODULE'),
+  ('numpy.fft',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/fft/__init__.py',
+   'PYMODULE'),
+  ('numpy.fft._helper',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/fft/_helper.py',
+   'PYMODULE'),
+  ('numpy.fft._pocketfft',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/fft/_pocketfft.py',
+   'PYMODULE'),
+  ('numpy.fft.helper',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/fft/helper.py',
+   'PYMODULE'),
+  ('numpy.lib',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/__init__.py',
+   'PYMODULE'),
+  ('numpy.lib._array_utils_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_array_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraypad_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_arraypad_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraysetops_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_arraysetops_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arrayterator_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_arrayterator_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._datasource',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_datasource.py',
+   'PYMODULE'),
+  ('numpy.lib._format_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_format_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._function_base_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._histograms_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_histograms_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._index_tricks_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_index_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._iotools',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_iotools.py',
+   'PYMODULE'),
+  ('numpy.lib._nanfunctions_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._npyio_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._polynomial_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_polynomial_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._scimath_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_scimath_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._shape_base_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_shape_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._stride_tricks_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_stride_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._twodim_base_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_twodim_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._type_check_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_type_check_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._ufunclike_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_ufunclike_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._utils_impl',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._version',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/_version.py',
+   'PYMODULE'),
+  ('numpy.lib.array_utils',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/array_utils.py',
+   'PYMODULE'),
+  ('numpy.lib.format',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/format.py',
+   'PYMODULE'),
+  ('numpy.lib.introspect',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/introspect.py',
+   'PYMODULE'),
+  ('numpy.lib.mixins',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/mixins.py',
+   'PYMODULE'),
+  ('numpy.lib.npyio',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/npyio.py',
+   'PYMODULE'),
+  ('numpy.lib.recfunctions',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/recfunctions.py',
+   'PYMODULE'),
+  ('numpy.lib.scimath',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/scimath.py',
+   'PYMODULE'),
+  ('numpy.lib.stride_tricks',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/lib/stride_tricks.py',
+   'PYMODULE'),
+  ('numpy.linalg',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/linalg/__init__.py',
+   'PYMODULE'),
+  ('numpy.linalg._linalg',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/linalg/_linalg.py',
+   'PYMODULE'),
+  ('numpy.linalg.linalg',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/linalg/linalg.py',
+   'PYMODULE'),
+  ('numpy.ma',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/ma/__init__.py',
+   'PYMODULE'),
+  ('numpy.ma.core',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/ma/core.py',
+   'PYMODULE'),
+  ('numpy.ma.extras',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/ma/extras.py',
+   'PYMODULE'),
+  ('numpy.ma.mrecords',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/ma/mrecords.py',
+   'PYMODULE'),
+  ('numpy.matlib',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/matlib.py',
+   'PYMODULE'),
+  ('numpy.matrixlib',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/matrixlib/__init__.py',
+   'PYMODULE'),
+  ('numpy.matrixlib.defmatrix',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/matrixlib/defmatrix.py',
+   'PYMODULE'),
+  ('numpy.polynomial',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/polynomial/__init__.py',
+   'PYMODULE'),
+  ('numpy.polynomial._polybase',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/polynomial/_polybase.py',
+   'PYMODULE'),
+  ('numpy.polynomial.chebyshev',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/polynomial/chebyshev.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/polynomial/hermite.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite_e',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/polynomial/hermite_e.py',
+   'PYMODULE'),
+  ('numpy.polynomial.laguerre',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/polynomial/laguerre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.legendre',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/polynomial/legendre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polynomial',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/polynomial/polynomial.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polyutils',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/polynomial/polyutils.py',
+   'PYMODULE'),
+  ('numpy.random',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/random/__init__.py',
+   'PYMODULE'),
+  ('numpy.random._pickle',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/random/_pickle.py',
+   'PYMODULE'),
+  ('numpy.rec',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/rec/__init__.py',
+   'PYMODULE'),
+  ('numpy.strings',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/strings/__init__.py',
+   'PYMODULE'),
+  ('numpy.testing',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/testing/__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/testing/_private/__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private.extbuild',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/testing/_private/extbuild.py',
+   'PYMODULE'),
+  ('numpy.testing._private.utils',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/testing/_private/utils.py',
+   'PYMODULE'),
+  ('numpy.testing.overrides',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/testing/overrides.py',
+   'PYMODULE'),
+  ('numpy.typing',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/typing/__init__.py',
+   'PYMODULE'),
+  ('numpy.version',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/numpy/version.py',
+   'PYMODULE'),
   ('opcode', '/usr/lib/python3.12/opcode.py', 'PYMODULE'),
   ('packaging',
    '/home/mulamba-mukoma/Desktop/converter pdf '
    'to.../venv/lib/python3.12/site-packages/packaging/__init__.py',
    'PYMODULE'),
-  ('packaging._elffile',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/_elffile.py',
-   'PYMODULE'),
-  ('packaging._manylinux',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/_manylinux.py',
-   'PYMODULE'),
-  ('packaging._musllinux',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/_musllinux.py',
-   'PYMODULE'),
-  ('packaging._parser',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/_parser.py',
-   'PYMODULE'),
   ('packaging._structures',
    '/home/mulamba-mukoma/Desktop/converter pdf '
    'to.../venv/lib/python3.12/site-packages/packaging/_structures.py',
-   'PYMODULE'),
-  ('packaging._tokenizer',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/_tokenizer.py',
-   'PYMODULE'),
-  ('packaging.licenses',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/licenses/__init__.py',
-   'PYMODULE'),
-  ('packaging.licenses._spdx',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/licenses/_spdx.py',
-   'PYMODULE'),
-  ('packaging.markers',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/markers.py',
-   'PYMODULE'),
-  ('packaging.requirements',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/requirements.py',
-   'PYMODULE'),
-  ('packaging.specifiers',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/specifiers.py',
-   'PYMODULE'),
-  ('packaging.tags',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/tags.py',
-   'PYMODULE'),
-  ('packaging.utils',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/packaging/utils.py',
    'PYMODULE'),
   ('packaging.version',
    '/home/mulamba-mukoma/Desktop/converter pdf '
    'to.../venv/lib/python3.12/site-packages/packaging/version.py',
    'PYMODULE'),
   ('pathlib', '/usr/lib/python3.12/pathlib.py', 'PYMODULE'),
+  ('pdb', '/usr/lib/python3.12/pdb.py', 'PYMODULE'),
   ('pickle', '/usr/lib/python3.12/pickle.py', 'PYMODULE'),
   ('pkgutil', '/usr/lib/python3.12/pkgutil.py', 'PYMODULE'),
   ('platform', '/usr/lib/python3.12/platform.py', 'PYMODULE'),
@@ -879,627 +1424,12 @@
   ('queue', '/usr/lib/python3.12/queue.py', 'PYMODULE'),
   ('quopri', '/usr/lib/python3.12/quopri.py', 'PYMODULE'),
   ('random', '/usr/lib/python3.12/random.py', 'PYMODULE'),
-  ('rlcompleter', '/usr/lib/python3.12/rlcompleter.py', 'PYMODULE'),
   ('runpy', '/usr/lib/python3.12/runpy.py', 'PYMODULE'),
   ('secrets', '/usr/lib/python3.12/secrets.py', 'PYMODULE'),
   ('selectors', '/usr/lib/python3.12/selectors.py', 'PYMODULE'),
-  ('setuptools',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/__init__.py',
-   'PYMODULE'),
-  ('setuptools._core_metadata',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_core_metadata.py',
-   'PYMODULE'),
-  ('setuptools._discovery',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_discovery.py',
-   'PYMODULE'),
-  ('setuptools._distutils',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/__init__.py',
-   'PYMODULE'),
-  ('setuptools._distutils._log',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/_log.py',
-   'PYMODULE'),
-  ('setuptools._distutils._modified',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/_modified.py',
-   'PYMODULE'),
-  ('setuptools._distutils._msvccompiler',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/_msvccompiler.py',
-   'PYMODULE'),
-  ('setuptools._distutils.archive_util',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/archive_util.py',
-   'PYMODULE'),
-  ('setuptools._distutils.ccompiler',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/ccompiler.py',
-   'PYMODULE'),
-  ('setuptools._distutils.cmd',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/cmd.py',
-   'PYMODULE'),
-  ('setuptools._distutils.command',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/command/__init__.py',
-   'PYMODULE'),
-  ('setuptools._distutils.command.bdist',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/command/bdist.py',
-   'PYMODULE'),
-  ('setuptools._distutils.command.build',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/command/build.py',
-   'PYMODULE'),
-  ('setuptools._distutils.command.build_ext',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/command/build_ext.py',
-   'PYMODULE'),
-  ('setuptools._distutils.command.sdist',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/command/sdist.py',
-   'PYMODULE'),
-  ('setuptools._distutils.compat',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/compat/__init__.py',
-   'PYMODULE'),
-  ('setuptools._distutils.compat.numpy',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/compat/numpy.py',
-   'PYMODULE'),
-  ('setuptools._distutils.compat.py39',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/compat/py39.py',
-   'PYMODULE'),
-  ('setuptools._distutils.compilers', '-', 'PYMODULE'),
-  ('setuptools._distutils.compilers.C', '-', 'PYMODULE'),
-  ('setuptools._distutils.compilers.C.base',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/compilers/C/base.py',
-   'PYMODULE'),
-  ('setuptools._distutils.compilers.C.errors',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/compilers/C/errors.py',
-   'PYMODULE'),
-  ('setuptools._distutils.compilers.C.msvc',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/compilers/C/msvc.py',
-   'PYMODULE'),
-  ('setuptools._distutils.core',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/core.py',
-   'PYMODULE'),
-  ('setuptools._distutils.debug',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/debug.py',
-   'PYMODULE'),
-  ('setuptools._distutils.dir_util',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/dir_util.py',
-   'PYMODULE'),
-  ('setuptools._distutils.dist',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/dist.py',
-   'PYMODULE'),
-  ('setuptools._distutils.errors',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/errors.py',
-   'PYMODULE'),
-  ('setuptools._distutils.extension',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/extension.py',
-   'PYMODULE'),
-  ('setuptools._distutils.fancy_getopt',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/fancy_getopt.py',
-   'PYMODULE'),
-  ('setuptools._distutils.file_util',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/file_util.py',
-   'PYMODULE'),
-  ('setuptools._distutils.filelist',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/filelist.py',
-   'PYMODULE'),
-  ('setuptools._distutils.log',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/log.py',
-   'PYMODULE'),
-  ('setuptools._distutils.spawn',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/spawn.py',
-   'PYMODULE'),
-  ('setuptools._distutils.sysconfig',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/sysconfig.py',
-   'PYMODULE'),
-  ('setuptools._distutils.text_file',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/text_file.py',
-   'PYMODULE'),
-  ('setuptools._distutils.util',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/util.py',
-   'PYMODULE'),
-  ('setuptools._distutils.version',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/version.py',
-   'PYMODULE'),
-  ('setuptools._distutils.versionpredicate',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_distutils/versionpredicate.py',
-   'PYMODULE'),
-  ('setuptools._entry_points',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_entry_points.py',
-   'PYMODULE'),
-  ('setuptools._imp',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_imp.py',
-   'PYMODULE'),
-  ('setuptools._importlib',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_importlib.py',
-   'PYMODULE'),
-  ('setuptools._itertools',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_itertools.py',
-   'PYMODULE'),
-  ('setuptools._normalization',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_normalization.py',
-   'PYMODULE'),
-  ('setuptools._path',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_path.py',
-   'PYMODULE'),
-  ('setuptools._reqs',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_reqs.py',
-   'PYMODULE'),
-  ('setuptools._shutil',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_shutil.py',
-   'PYMODULE'),
-  ('setuptools._static',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_static.py',
-   'PYMODULE'),
-  ('setuptools._vendor', '-', 'PYMODULE'),
-  ('setuptools._vendor.backports',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/backports/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.backports.tarfile',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/backports/tarfile/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.backports.tarfile.compat',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/backports/tarfile/compat/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.backports.tarfile.compat.py38',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/backports/tarfile/compat/py38.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata._adapters',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/_adapters.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata._collections',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/_collections.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata._compat',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/_compat.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata._functools',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/_functools.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata._itertools',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/_itertools.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata._meta',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/_meta.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata._text',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/_text.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata.compat',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/compat/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata.compat.py311',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/compat/py311.py',
-   'PYMODULE'),
-  ('setuptools._vendor.importlib_metadata.compat.py39',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/importlib_metadata/compat/py39.py',
-   'PYMODULE'),
-  ('setuptools._vendor.jaraco', '-', 'PYMODULE'),
-  ('setuptools._vendor.jaraco.context',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/jaraco/context.py',
-   'PYMODULE'),
-  ('setuptools._vendor.jaraco.functools',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/jaraco/functools/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.jaraco.text',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/jaraco/text/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.more_itertools',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/more_itertools/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.more_itertools.more',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/more_itertools/more.py',
-   'PYMODULE'),
-  ('setuptools._vendor.more_itertools.recipes',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/more_itertools/recipes.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging._elffile',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/_elffile.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging._manylinux',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/_manylinux.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging._musllinux',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/_musllinux.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging._parser',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/_parser.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging._structures',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/_structures.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging._tokenizer',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/_tokenizer.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging.markers',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/markers.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging.requirements',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/requirements.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging.specifiers',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/specifiers.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging.tags',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/tags.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging.utils',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/utils.py',
-   'PYMODULE'),
-  ('setuptools._vendor.packaging.version',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/packaging/version.py',
-   'PYMODULE'),
-  ('setuptools._vendor.tomli',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/tomli/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.tomli._parser',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/tomli/_parser.py',
-   'PYMODULE'),
-  ('setuptools._vendor.tomli._re',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/tomli/_re.py',
-   'PYMODULE'),
-  ('setuptools._vendor.tomli._types',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/tomli/_types.py',
-   'PYMODULE'),
-  ('setuptools._vendor.typing_extensions',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/typing_extensions.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.cli',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/cli/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.cli.convert',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/cli/convert.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.cli.pack',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/cli/pack.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.cli.tags',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/cli/tags.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.cli.unpack',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/cli/unpack.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.macosx_libfile',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/macosx_libfile.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.metadata',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/metadata.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.util',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/util.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._elffile',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/_elffile.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._manylinux',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/_manylinux.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._musllinux',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/_musllinux.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._parser',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/_parser.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._structures',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/_structures.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._tokenizer',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/_tokenizer.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.markers',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/markers.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.requirements',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/requirements.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.specifiers',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/specifiers.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.tags',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/tags.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.utils',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/utils.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.version',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/vendored/packaging/version.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.wheelfile',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/wheelfile.py',
-   'PYMODULE'),
-  ('setuptools._vendor.zipp',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/zipp/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.zipp.compat',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/zipp/compat/__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.zipp.compat.py310',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/zipp/compat/py310.py',
-   'PYMODULE'),
-  ('setuptools._vendor.zipp.glob',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/_vendor/zipp/glob.py',
-   'PYMODULE'),
-  ('setuptools.archive_util',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/archive_util.py',
-   'PYMODULE'),
-  ('setuptools.command',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/command/__init__.py',
-   'PYMODULE'),
-  ('setuptools.command._requirestxt',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/command/_requirestxt.py',
-   'PYMODULE'),
-  ('setuptools.command.bdist_egg',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/command/bdist_egg.py',
-   'PYMODULE'),
-  ('setuptools.command.bdist_wheel',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/command/bdist_wheel.py',
-   'PYMODULE'),
-  ('setuptools.command.build',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/command/build.py',
-   'PYMODULE'),
-  ('setuptools.command.egg_info',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/command/egg_info.py',
-   'PYMODULE'),
-  ('setuptools.command.sdist',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/command/sdist.py',
-   'PYMODULE'),
-  ('setuptools.command.setopt',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/command/setopt.py',
-   'PYMODULE'),
-  ('setuptools.compat',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/compat/__init__.py',
-   'PYMODULE'),
-  ('setuptools.compat.py310',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/compat/py310.py',
-   'PYMODULE'),
-  ('setuptools.compat.py311',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/compat/py311.py',
-   'PYMODULE'),
-  ('setuptools.compat.py39',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/compat/py39.py',
-   'PYMODULE'),
-  ('setuptools.config',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/__init__.py',
-   'PYMODULE'),
-  ('setuptools.config._apply_pyprojecttoml',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/_apply_pyprojecttoml.py',
-   'PYMODULE'),
-  ('setuptools.config._validate_pyproject',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/_validate_pyproject/__init__.py',
-   'PYMODULE'),
-  ('setuptools.config._validate_pyproject.error_reporting',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/_validate_pyproject/error_reporting.py',
-   'PYMODULE'),
-  ('setuptools.config._validate_pyproject.extra_validations',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/_validate_pyproject/extra_validations.py',
-   'PYMODULE'),
-  ('setuptools.config._validate_pyproject.fastjsonschema_exceptions',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/_validate_pyproject/fastjsonschema_exceptions.py',
-   'PYMODULE'),
-  ('setuptools.config._validate_pyproject.fastjsonschema_validations',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/_validate_pyproject/fastjsonschema_validations.py',
-   'PYMODULE'),
-  ('setuptools.config._validate_pyproject.formats',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/_validate_pyproject/formats.py',
-   'PYMODULE'),
-  ('setuptools.config.expand',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/expand.py',
-   'PYMODULE'),
-  ('setuptools.config.pyprojecttoml',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/pyprojecttoml.py',
-   'PYMODULE'),
-  ('setuptools.config.setupcfg',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/config/setupcfg.py',
-   'PYMODULE'),
-  ('setuptools.depends',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/depends.py',
-   'PYMODULE'),
-  ('setuptools.discovery',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/discovery.py',
-   'PYMODULE'),
-  ('setuptools.dist',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/dist.py',
-   'PYMODULE'),
-  ('setuptools.errors',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/errors.py',
-   'PYMODULE'),
-  ('setuptools.extension',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/extension.py',
-   'PYMODULE'),
-  ('setuptools.glob',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/glob.py',
-   'PYMODULE'),
-  ('setuptools.installer',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/installer.py',
-   'PYMODULE'),
-  ('setuptools.logging',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/logging.py',
-   'PYMODULE'),
-  ('setuptools.monkey',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/monkey.py',
-   'PYMODULE'),
-  ('setuptools.msvc',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/msvc.py',
-   'PYMODULE'),
-  ('setuptools.unicode_utils',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/unicode_utils.py',
-   'PYMODULE'),
-  ('setuptools.version',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/version.py',
-   'PYMODULE'),
-  ('setuptools.warnings',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/warnings.py',
-   'PYMODULE'),
-  ('setuptools.wheel',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/wheel.py',
-   'PYMODULE'),
-  ('setuptools.windows_support',
-   '/home/mulamba-mukoma/Desktop/converter pdf '
-   'to.../venv/lib/python3.12/site-packages/setuptools/windows_support.py',
-   'PYMODULE'),
   ('shlex', '/usr/lib/python3.12/shlex.py', 'PYMODULE'),
   ('shutil', '/usr/lib/python3.12/shutil.py', 'PYMODULE'),
   ('signal', '/usr/lib/python3.12/signal.py', 'PYMODULE'),
-  ('site', '/usr/lib/python3.12/site.py', 'PYMODULE'),
-  ('sitecustomize', '/usr/lib/python3.12/sitecustomize.py', 'PYMODULE'),
   ('socket', '/usr/lib/python3.12/socket.py', 'PYMODULE'),
   ('socketserver', '/usr/lib/python3.12/socketserver.py', 'PYMODULE'),
   ('ssl', '/usr/lib/python3.12/ssl.py', 'PYMODULE'),
@@ -1531,13 +1461,13 @@
   ('tkinter.ttk', '/usr/lib/python3.12/tkinter/ttk.py', 'PYMODULE'),
   ('token', '/usr/lib/python3.12/token.py', 'PYMODULE'),
   ('tokenize', '/usr/lib/python3.12/tokenize.py', 'PYMODULE'),
-  ('tomllib', '/usr/lib/python3.12/tomllib/__init__.py', 'PYMODULE'),
-  ('tomllib._parser', '/usr/lib/python3.12/tomllib/_parser.py', 'PYMODULE'),
-  ('tomllib._re', '/usr/lib/python3.12/tomllib/_re.py', 'PYMODULE'),
-  ('tomllib._types', '/usr/lib/python3.12/tomllib/_types.py', 'PYMODULE'),
   ('tracemalloc', '/usr/lib/python3.12/tracemalloc.py', 'PYMODULE'),
   ('tty', '/usr/lib/python3.12/tty.py', 'PYMODULE'),
   ('typing', '/usr/lib/python3.12/typing.py', 'PYMODULE'),
+  ('typing_extensions',
+   '/home/mulamba-mukoma/Desktop/converter pdf '
+   'to.../venv/lib/python3.12/site-packages/typing_extensions.py',
+   'PYMODULE'),
   ('unittest', '/usr/lib/python3.12/unittest/__init__.py', 'PYMODULE'),
   ('unittest._log', '/usr/lib/python3.12/unittest/_log.py', 'PYMODULE'),
   ('unittest.async_case',
@@ -1546,7 +1476,6 @@
   ('unittest.case', '/usr/lib/python3.12/unittest/case.py', 'PYMODULE'),
   ('unittest.loader', '/usr/lib/python3.12/unittest/loader.py', 'PYMODULE'),
   ('unittest.main', '/usr/lib/python3.12/unittest/main.py', 'PYMODULE'),
-  ('unittest.mock', '/usr/lib/python3.12/unittest/mock.py', 'PYMODULE'),
   ('unittest.result', '/usr/lib/python3.12/unittest/result.py', 'PYMODULE'),
   ('unittest.runner', '/usr/lib/python3.12/unittest/runner.py', 'PYMODULE'),
   ('unittest.signals', '/usr/lib/python3.12/unittest/signals.py', 'PYMODULE'),
