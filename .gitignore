@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Build artifacts
+build/
+dist/
+*.AppImage
+appimagetool
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
