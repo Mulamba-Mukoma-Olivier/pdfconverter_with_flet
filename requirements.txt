@@ -1,4 +1,7 @@
 
 pypandoc
-customtkinter
-pyinstaller
+flet
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles

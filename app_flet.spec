@@ -2,9 +2,9 @@
 
 
 a = Analysis(
-    ['app.py'],
+    ['app_flet.py'],
     pathex=[],
-    binaries=[('/usr/bin/pandoc', 'pandoc'), ('/usr/bin/wkhtmltopdf', 'wkhtmltopdf')],
+    binaries=[],
     datas=[],
     hiddenimports=[],
     hookspath=[],
@@ -22,14 +22,14 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='FileConverter',
+    name='app_flet',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
     upx=True,
     upx_exclude=[],
     runtime_tmpdir=None,
-    console=True,
+    console=False,
     disable_windowed_traceback=False,
     argv_emulation=False,
     target_arch=None,

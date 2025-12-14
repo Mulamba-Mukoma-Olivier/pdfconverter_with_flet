@@ -1,3 +1,0 @@
-Ceci est un fichier de test pour la conversion.
-Il contient du texte simple.
-Test de conversion vers différents formats.
